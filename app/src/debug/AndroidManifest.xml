@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Debug builds may talk http:// to a server on your own machine (tools/mock-server.py, or your container). -->
+<manifest xmlns:android="http://schemas.android.com/apk/res/android" xmlns:tools="http://schemas.android.com/tools">
+    <application android:usesCleartextTraffic="true" android:label="Departures DEBUG" tools:replace="android:usesCleartextTraffic,android:label" />
+</manifest>

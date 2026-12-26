@@ -1,0 +1,27 @@
+Privacy policy for AKL Live Departure Widget
+Last updated: 26 December 2026
+
+AKL Live Departure Widget is an unofficial app. It is not made, endorsed or supported by Auckland Transport.
+
+In short: there are no accounts, ads, analytics or tracking. Your location itself never leaves your phone.
+
+What stays on your phone
+- Your saved stops, routes and settings.
+- Your approximate location, if you allow it. The app uses it only to work out which of your saved stops is closest. It is not sent anywhere.
+Uninstalling the app deletes all of this.
+
+What is sent over the internet
+- To show departures, the app asks the app's server for the stop you are viewing, by its stop number. It may also ask for your other saved stops, so they are ready when you switch. It also downloads the list of all stops when you search. These requests are encrypted.
+- If you use the closest-stop option, that stop is usually one near you, so a request can hint at your rough area. The server uses the stop number to answer and does not record it.
+- Like any internet service, the server sees the IP address a request comes from. It is kept only in the server's memory, to limit excessive use. It is not written to logs or storage, or linked to you or to the stops you view.
+- The server runs on Fly.io, currently in the United States. Fly.io handles the network traffic and may process IP addresses under its own privacy policy.
+- "Map" opens AT Mobile or Auckland Transport's website, which have their own privacy policies.
+
+Nothing is sold, or shared for advertising.
+
+Permissions
+- Approximate location (optional): choosing your closest stop.
+- Notifications (optional): live times while you are tracking a stop.
+
+Contact
+Use the developer contact details on the app's Google Play page. If this policy changes, the new version will be published there and in the app.
